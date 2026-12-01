@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXCoreModule_SD_ContactsWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXCoreModule_SD_ContactsWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXCoreModule_SD_Contacts",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXCoreModule_SD_Contacts-5.0.0.xcframework.zip",
-			checksum: "8ec83af4c24dcaffd18e131447f68e4d60b305d08d8e40e0b4f0dafc7a15ec4a"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXCoreModule_SD_Contacts-5.0.4.xcframework.zip",
+			checksum: "3e9d26a9703bb1a3342bcc93b3f7b32f8d75caab336ed491fbfa8717f7b71f17"
 		)
 	]
 )
